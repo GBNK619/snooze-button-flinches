@@ -20,3 +20,5 @@ payoff. A tiny deterministic Node writer emits the locked text byte for
 byte as UTF-8, and a validation gate checks the 1-140 character range,
 rejects whitespace-only or padded text, and enforces the exact locked
 length before anything is written.
+
+Validated locally before submission.
